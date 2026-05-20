@@ -1,0 +1,35 @@
+{
+  "name": "system-qrevent",
+  "version": "0.1.0",
+  "description": "",
+  "types": "module",
+  "workspaces": [
+    "frontend",
+    "backend"
+  ],
+  "scripts": {
+    "start": "run-p start:backend start:frontend",
+    "start:frontend": "npm -w frontend run start",
+    "start:backend": "npm -w backend run start",
+    "build": "run-s build:backend build:frontend",
+    "build:frontend": "npm -w frontend run build",
+    "build:backend": "npm -w backend run build",
+    "lint": "run-s lint:backend lint:frontend",
+    "lint:frontend": "npm -w frontend run lint",
+    "lint:backend": "npm -w backend run lint"
+  },
+  "dependencies": {
+    "npm-run-all": "^4.1.5"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/predo17/QRevent.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/predo17/QRevent/issues"
+  },
+  "homepage": "https://github.com/predo17/QRevent#readme"
+}
