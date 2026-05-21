@@ -8,9 +8,9 @@
     "backend"
   ],
   "scripts": {
-    "start": "run-p start:backend start:frontend",
-    "start:frontend": "npm -w frontend run start",
-    "start:backend": "npm -w backend run start",
+    "start": "run-p dev:backend dev:frontend",
+    "start:frontend": "npm -w frontend run dev",
+    "start:backend": "npm -w backend run dev",
     "build": "run-s build:backend build:frontend",
     "build:frontend": "npm -w frontend run build",
     "build:backend": "npm -w backend run build",
